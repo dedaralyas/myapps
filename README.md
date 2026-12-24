@@ -25,19 +25,32 @@ It is a small homemade script. It sends nothing online, and you can read all of 
 | 7-Zip | `winget install 7zip.7zip` |
 | Antigravity | `winget install Google.Antigravity` |
 | Blip | `winget install 9N7JSXC1SJK6` |
+| Brave | `winget install XP8C9QZMS2PC1T` |
 | ChatGPT | `winget install 9PLM9XGG6VKS` |
 | Claude | `winget install Anthropic.Claude` |
 | Cursor | `winget install Anysphere.Cursor` |
+| Discord | `winget install XPDC2RH70K22MN` |
 | Dropshelf | `winget install 9MZPC6P14L7N` |
+| EarTrumpet | `winget install File-New-Project.EarTrumpet` |
 | File Pilot | `winget install Voidstar.FilePilot` |
+| Files | `winget install FilesCommunity.Files` |
 | FluentWeather | `winget install 9PFD136M8457` |
 | Git | `winget install Git.Git` |
+| Google Chrome | `winget install Google.Chrome` |
+| iCloud | `winget install 9PKTQ5699M62` |
 | iMazing | `winget install DigiDNA.iMazing` |
+| Instagram | `winget install 9NBLGGH5L9XT` |
+| IPTV Player Zero | `winget install 9P921Z1KFSV9` |
 | iTunes | `winget install Apple.iTunes` |
+| Microsoft Journal | `winget install 9N318R854RHH` |
 | Node.js | `winget install OpenJS.NodeJS.LTS` |
 | Ollama | `winget install Ollama.Ollama` |
+| OneNote | `winget install XPFFZHVGQWWLHB` |
 | Poe | `winget install Quora.Poe` |
+| PowerShell | `winget install 9MZ1SNWT0N5D` |
 | PowerToys | `winget install Microsoft.PowerToys` |
+| Proton Mail | `winget install Proton.ProtonMail` |
+| Python | `winget install Python.Python.3.13` |
 | QuickLook | `winget install 9NV4BS3L1H4S` |
 | Rainmeter | `winget install Rainmeter.Rainmeter` |
 | Rufus | `winget install Rufus.Rufus` |
@@ -45,13 +58,17 @@ It is a small homemade script. It sends nothing online, and you can read all of 
 | Spotify | `winget install Spotify.Spotify` |
 | Sucrose Wallpaper Engine | `winget install Taiizor.SucroseWallpaperEngine` |
 | Tailscale | `winget install Tailscale.Tailscale` |
+| Telegram | `winget install Telegram.TelegramDesktop` |
 | TeraBox | `winget install Baidu.TeraBox` |
 | TradingView | `winget install TradingView.TradingViewDesktop` |
 | Twinkle Tray | `winget install xanderfrangos.twinkletray` |
+| UltraPad | `winget install 9N4RS1Z70SQ0` |
+| UniGetUI | `winget install XPFFTQ032PTPHF` |
+| WhatsApp | `winget install 9NKSQGP7F2NH` |
 | Windhawk | `winget install RamenSoftware.Windhawk` |
 | Wintoys | `winget install 9P8LTPGCBZXD` |
 
-**All 28 at once** (paste in cmd):
+**All 45 at once** (paste in cmd):
 
 ```
 curl -Lo apps.json https://github.com/dedaralyas/myapps/raw/main/apps.json && winget import apps.json

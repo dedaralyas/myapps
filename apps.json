@@ -1,6 +1,6 @@
 {
   "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
-  "CreationDate": "2026-12-24T00:00:00.000-00:00",
+  "CreationDate": "2026-12-24T01:00:00+01:00",
   "Sources": [
     {
       "Packages": [
@@ -66,6 +66,24 @@
         },
         {
           "PackageIdentifier": "RamenSoftware.Windhawk"
+        },
+        {
+          "PackageIdentifier": "File-New-Project.EarTrumpet"
+        },
+        {
+          "PackageIdentifier": "FilesCommunity.Files"
+        },
+        {
+          "PackageIdentifier": "Google.Chrome"
+        },
+        {
+          "PackageIdentifier": "Python.Python.3.13"
+        },
+        {
+          "PackageIdentifier": "Telegram.TelegramDesktop"
+        },
+        {
+          "PackageIdentifier": "Proton.ProtonMail"
         }
       ],
       "SourceDetails": {
@@ -97,6 +115,39 @@
         },
         {
           "PackageIdentifier": "9P8LTPGCBZXD"
+        },
+        {
+          "PackageIdentifier": "XPDC2RH70K22MN"
+        },
+        {
+          "PackageIdentifier": "XP8C9QZMS2PC1T"
+        },
+        {
+          "PackageIdentifier": "9PKTQ5699M62"
+        },
+        {
+          "PackageIdentifier": "9NBLGGH5L9XT"
+        },
+        {
+          "PackageIdentifier": "9N318R854RHH"
+        },
+        {
+          "PackageIdentifier": "9MZ1SNWT0N5D"
+        },
+        {
+          "PackageIdentifier": "XPFFZHVGQWWLHB"
+        },
+        {
+          "PackageIdentifier": "9P921Z1KFSV9"
+        },
+        {
+          "PackageIdentifier": "9N4RS1Z70SQ0"
+        },
+        {
+          "PackageIdentifier": "XPFFTQ032PTPHF"
+        },
+        {
+          "PackageIdentifier": "9NKSQGP7F2NH"
         }
       ],
       "SourceDetails": {
