@@ -83,6 +83,64 @@ curl -Lo %PUBLIC%\office.xml https://github.com/dedaralyas/myapps/raw/main/offic
 You need your own Microsoft 365 subscription: open Word afterwards and sign in.
 Every app comes from its official source, not from this page.
 
+## Most needed on a new PC
+
+| App | What for | Line |
+|---|---|---|
+| Microsoft Visual C++ (x64) | many apps and games need it | `winget install Microsoft.VCRedist.2015+.x64` |
+| .NET Desktop Runtime 8 | many apps need it | `winget install Microsoft.DotNet.DesktopRuntime.8` |
+| WebView2 | many apps need it | `winget install Microsoft.EdgeWebView2Runtime` |
+| Java | for Java apps | `winget install Oracle.JavaRuntimeEnvironment` |
+| VLC | plays every video | `winget install VideoLAN.VLC` |
+| Adobe Acrobat Reader | PDF files | `winget install Adobe.Acrobat.Reader.64-bit` |
+| LibreOffice | free Word, Excel, PowerPoint | `winget install TheDocumentFoundation.LibreOffice` |
+| Everything | finds any file fast | `winget install voidtools.Everything` |
+| Malwarebytes | checks for viruses | `winget install Malwarebytes.Malwarebytes` |
+| Bitwarden | saves passwords | `winget install Bitwarden.Bitwarden` |
+
+**All 10 at once** (paste in cmd):
+
+```
+winget install Microsoft.VCRedist.2015+.x64 Microsoft.DotNet.DesktopRuntime.8 Microsoft.EdgeWebView2Runtime Oracle.JavaRuntimeEnvironment VideoLAN.VLC Adobe.Acrobat.Reader.64-bit TheDocumentFoundation.LibreOffice voidtools.Everything Malwarebytes.Malwarebytes Bitwarden.Bitwarden
+```
+
+## Most used apps
+
+| App | What for | Line |
+|---|---|---|
+| Firefox | browser | `winget install Mozilla.Firefox` |
+| Opera | browser | `winget install Opera.Opera` |
+| Zoom | video calls | `winget install Zoom.Zoom` |
+| Viber | messages and calls | `winget install Rakuten.Viber` |
+| Signal | private messages | `winget install OpenWhisperSystems.Signal` |
+| Slack | work chat | `winget install SlackTechnologies.Slack` |
+| Thunderbird | email | `winget install Mozilla.Thunderbird` |
+| Netflix | films and series | `winget install 9WZDNCRFJ3TJ` |
+| TikTok | videos | `winget install 9NH2GPH4JZS4` |
+| Canva | easy design | `winget install Canva.Canva` |
+| CapCut | edit videos | `winget install ByteDance.CapCut` |
+| OBS Studio | record the screen | `winget install OBSProject.OBSStudio` |
+| HandBrake | convert videos | `winget install HandBrake.HandBrake` |
+| Audacity | edit sound | `winget install Audacity.Audacity` |
+| GIMP | edit photos | `winget install GIMP.GIMP.3` |
+| Paint.NET | edit photos, simple | `winget install dotPDN.PaintDotNet` |
+| Krita | drawing | `winget install KDE.Krita` |
+| Blender | 3D | `winget install BlenderFoundation.Blender` |
+| ShareX | screenshots | `winget install ShareX.ShareX` |
+| Lively Wallpaper | moving wallpapers | `winget install rocksdanister.LivelyWallpaper` |
+| Steam | games | `winget install Valve.Steam` |
+| Dropbox | files online | `winget install Dropbox.Dropbox` |
+| Google Drive | files online | `winget install Google.GoogleDrive` |
+| AnyDesk | control another PC | `winget install AnyDesk.AnyDesk` |
+| TeamViewer | control another PC | `winget install TeamViewer.TeamViewer` |
+| WinRAR | zip and rar files | `winget install RARLab.WinRAR` |
+| Notion | notes and plans | `winget install Notion.Notion` |
+| Obsidian | notes | `winget install Obsidian.Obsidian` |
+| Notepad++ | text and code | `winget install Notepad++.Notepad++` |
+| Visual Studio Code | code | `winget install Microsoft.VisualStudioCode` |
+| CrystalDiskInfo | disk health | `winget install CrystalDewWorld.CrystalDiskInfo` |
+| HWiNFO | PC details | `winget install REALiX.HWiNFO` |
+
 ## Kurdish Sorani fonts for Office
 
 23 free fonts with every Sorani letter (ڕ ڵ ۆ ێ ە and the rest).
