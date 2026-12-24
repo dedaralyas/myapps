@@ -1,0 +1,10 @@
+MY APPS - a folder of apps on the Windows 11 taskbar
+
+1. Unzip this folder first (hold it, then Extract all).
+2. Open Install.
+3. If it asks for PowerShell, install it from the Microsoft Store, then open Install again.
+4. Tap the new My apps icon on the taskbar, tap + and choose your apps, then Done.
+
+It is a small homemade script, not a Store app, so Windows may warn about it.
+It sends nothing online. You can read all of it in the "files" folder.
+To remove it, open Uninstall.
