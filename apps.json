@@ -1,0 +1,111 @@
+{
+  "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
+  "CreationDate": "2026-12-24T00:00:00.000-00:00",
+  "Sources": [
+    {
+      "Packages": [
+        {
+          "PackageIdentifier": "7zip.7zip"
+        },
+        {
+          "PackageIdentifier": "Google.Antigravity"
+        },
+        {
+          "PackageIdentifier": "Anthropic.Claude"
+        },
+        {
+          "PackageIdentifier": "Anysphere.Cursor"
+        },
+        {
+          "PackageIdentifier": "Voidstar.FilePilot"
+        },
+        {
+          "PackageIdentifier": "Git.Git"
+        },
+        {
+          "PackageIdentifier": "DigiDNA.iMazing"
+        },
+        {
+          "PackageIdentifier": "Apple.iTunes"
+        },
+        {
+          "PackageIdentifier": "OpenJS.NodeJS.LTS"
+        },
+        {
+          "PackageIdentifier": "Ollama.Ollama"
+        },
+        {
+          "PackageIdentifier": "Quora.Poe"
+        },
+        {
+          "PackageIdentifier": "Microsoft.PowerToys"
+        },
+        {
+          "PackageIdentifier": "Rainmeter.Rainmeter"
+        },
+        {
+          "PackageIdentifier": "Rufus.Rufus"
+        },
+        {
+          "PackageIdentifier": "Spotify.Spotify"
+        },
+        {
+          "PackageIdentifier": "Taiizor.SucroseWallpaperEngine"
+        },
+        {
+          "PackageIdentifier": "Tailscale.Tailscale"
+        },
+        {
+          "PackageIdentifier": "Baidu.TeraBox"
+        },
+        {
+          "PackageIdentifier": "TradingView.TradingViewDesktop"
+        },
+        {
+          "PackageIdentifier": "xanderfrangos.twinkletray"
+        },
+        {
+          "PackageIdentifier": "RamenSoftware.Windhawk"
+        }
+      ],
+      "SourceDetails": {
+        "Argument": "https://cdn.winget.microsoft.com/cache",
+        "Identifier": "Microsoft.Winget.Source_8wekyb3d8bbwe",
+        "Name": "winget",
+        "Type": "Microsoft.PreIndexed.Package"
+      }
+    },
+    {
+      "Packages": [
+        {
+          "PackageIdentifier": "9N7JSXC1SJK6"
+        },
+        {
+          "PackageIdentifier": "9PLM9XGG6VKS"
+        },
+        {
+          "PackageIdentifier": "9MZPC6P14L7N"
+        },
+        {
+          "PackageIdentifier": "9PFD136M8457"
+        },
+        {
+          "PackageIdentifier": "9NV4BS3L1H4S"
+        },
+        {
+          "PackageIdentifier": "9NTSNMSVCB5L"
+        },
+        {
+          "PackageIdentifier": "9P8LTPGCBZXD"
+        }
+      ],
+      "SourceDetails": {
+        "Argument": "https://storeedgefd.dsx.mp.microsoft.com/v9.0",
+        "Identifier": "StoreEdgeFD",
+        "Name": "msstore",
+        "Type": "Microsoft.Rest"
+      }
+    }
+  ],
+  "WinGetVersion": "1.9.0"
+}

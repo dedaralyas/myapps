@@ -18,8 +18,43 @@ It is a small homemade script. It sends nothing online, and you can read all of 
 
 ## More apps
 
-A menu that installs apps from their official sources with winget. Type the numbers you want (paste in cmd):
+**One app:** paste its line in cmd.
+
+| App | Line |
+|---|---|
+| 7-Zip | `winget install 7zip.7zip` |
+| Antigravity | `winget install Google.Antigravity` |
+| Blip | `winget install 9N7JSXC1SJK6` |
+| ChatGPT | `winget install 9PLM9XGG6VKS` |
+| Claude | `winget install Anthropic.Claude` |
+| Cursor | `winget install Anysphere.Cursor` |
+| Dropshelf | `winget install 9MZPC6P14L7N` |
+| File Pilot | `winget install Voidstar.FilePilot` |
+| FluentWeather | `winget install 9PFD136M8457` |
+| Git | `winget install Git.Git` |
+| iMazing | `winget install DigiDNA.iMazing` |
+| iTunes | `winget install Apple.iTunes` |
+| Node.js | `winget install OpenJS.NodeJS.LTS` |
+| Ollama | `winget install Ollama.Ollama` |
+| Poe | `winget install Quora.Poe` |
+| PowerToys | `winget install Microsoft.PowerToys` |
+| QuickLook | `winget install 9NV4BS3L1H4S` |
+| Rainmeter | `winget install Rainmeter.Rainmeter` |
+| Rufus | `winget install Rufus.Rufus` |
+| Screenbox | `winget install 9NTSNMSVCB5L` |
+| Spotify | `winget install Spotify.Spotify` |
+| Sucrose Wallpaper Engine | `winget install Taiizor.SucroseWallpaperEngine` |
+| Tailscale | `winget install Tailscale.Tailscale` |
+| TeraBox | `winget install Baidu.TeraBox` |
+| TradingView | `winget install TradingView.TradingViewDesktop` |
+| Twinkle Tray | `winget install xanderfrangos.twinkletray` |
+| Windhawk | `winget install RamenSoftware.Windhawk` |
+| Wintoys | `winget install 9P8LTPGCBZXD` |
+
+**All 28 at once** (paste in cmd):
 
 ```
-powershell -c "irm https://github.com/dedaralyas/myapps/raw/main/apps | iex"
+curl -Lo apps.json https://github.com/dedaralyas/myapps/raw/main/apps.json && winget import apps.json
 ```
+
+Every app comes from its official source, not from this page.
