@@ -1,0 +1,39 @@
+# Installs apps from their official sources with winget. You choose which ones.
+$apps = @'
+7-Zip|7zip.7zip
+Antigravity|Google.Antigravity
+Blip|9N7JSXC1SJK6
+ChatGPT|9PLM9XGG6VKS
+Claude|Anthropic.Claude
+Cursor|Anysphere.Cursor
+Dropshelf|9MZPC6P14L7N
+File Pilot|Voidstar.FilePilot
+FluentWeather|9PFD136M8457
+Git|Git.Git
+iMazing|DigiDNA.iMazing
+iTunes|Apple.iTunes
+Node.js|OpenJS.NodeJS.LTS
+Ollama|Ollama.Ollama
+Poe|Quora.Poe
+PowerToys|Microsoft.PowerToys
+QuickLook|9NV4BS3L1H4S
+Rainmeter|Rainmeter.Rainmeter
+Rufus|Rufus.Rufus
+Screenbox|9NTSNMSVCB5L
+Spotify|Spotify.Spotify
+Sucrose Wallpaper Engine|Taiizor.SucroseWallpaperEngine
+Tailscale|Tailscale.Tailscale
+TeraBox|Baidu.TeraBox
+TradingView|TradingView.TradingViewDesktop
+Twinkle Tray|xanderfrangos.twinkletray
+Windhawk|RamenSoftware.Windhawk
+Wintoys|9P8LTPGCBZXD
+'@ -split "\r?\n" | Where-Object { $_ }
+for ($i = 0; $i -lt $apps.Count; $i++) { '{0,3}  {1}' -f ($i + 1), $apps[$i].Split('|')[0] }
+$pick = Read-Host 'Type the numbers you want (for example 1 5 21), or all'
+$want = if ($pick.Trim() -eq 'all') { 1..$apps.Count } else { [regex]::Matches($pick, '\d+') | ForEach-Object { [int]$_.Value } | Where-Object { $_ -ge 1 -and $_ -le $apps.Count } | Select-Object -Unique }
+foreach ($n in $want) {
+  $name, $id = $apps[$n - 1].Split('|'); $from = if ($id -match '^[0-9A-Z]{12}$') { 'msstore' } else { 'winget' }
+  Write-Host "`n$name" -ForegroundColor Cyan; winget install --id $id --exact --source $from
+}
+'Finished.'
