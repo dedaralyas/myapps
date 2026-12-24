@@ -82,3 +82,21 @@ curl -Lo %PUBLIC%\office.xml https://github.com/dedaralyas/myapps/raw/main/offic
 
 You need your own Microsoft 365 subscription: open Word afterwards and sign in.
 Every app comes from its official source, not from this page.
+
+## Kurdish Sorani fonts for Office
+
+23 free fonts with every Sorani letter (ڕ ڵ ۆ ێ ە and the rest).
+
+**1. Download:**
+
+```
+curl -Lo %PUBLIC%\sorani.zip https://github.com/dedaralyas/myapps/raw/main/sorani.zip && tar -xf %PUBLIC%\sorani.zip -C %PUBLIC%
+```
+
+**2. Put them in Office:**
+
+```
+%PUBLIC%\sorani\Install.cmd
+```
+
+Then close Word, Excel and PowerPoint and open them again. Fonts: Amiri, Aref Ruqaa, Beiruti, Estedad, Harmattan, IBM Plex Sans Arabic, Jomhuria, Katibeh, Kufam, Lateef, Mada, Marhey, Mirza, Noto Kufi Arabic, Noto Naskh Arabic, Noto Nastaliq Urdu, Noto Sans Arabic, Parastoo, Playpen Sans Arabic, Reem Kufi, Scheherazade New, Vazirmatn, Zain. They come from [Google Fonts](https://github.com/google/fonts) under the SIL Open Font License (inside the zip).
