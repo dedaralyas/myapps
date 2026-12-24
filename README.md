@@ -141,6 +141,41 @@ winget install Microsoft.VCRedist.2015+.x64 Microsoft.DotNet.DesktopRuntime.8 Mi
 | CrystalDiskInfo | disk health | `winget install CrystalDewWorld.CrystalDiskInfo` |
 | HWiNFO | PC details | `winget install REALiX.HWiNFO` |
 
+## Chrome extensions
+
+Paste a line in cmd. It opens the extension in the Chrome Web Store, then tap **Add to Chrome**.
+
+| Extension | What for | Line |
+|---|---|---|
+| uBlock Origin Lite | blocks ads | `start chrome https://chromewebstore.google.com/detail/ddkjiahejlhfcafbddmgiahcphecmpfh` |
+| Adblock Plus | blocks ads (choose only one ad blocker) | `start chrome https://chromewebstore.google.com/detail/cfhdojbkjhnklbpkdaibdccddilifddb` |
+| Privacy Badger | stops tracking | `start chrome https://chromewebstore.google.com/detail/pkehgijcmpdhfbdbbnkijodmdjhbjlgp` |
+| Bitwarden | saves passwords | `start chrome https://chromewebstore.google.com/detail/nngceckbapebfimnlniiiahkandclblb` |
+| Dark Reader | makes every site dark | `start chrome https://chromewebstore.google.com/detail/eimadpbcbfnmbkopoojfekhnkhdbieeh` |
+| Google Translate | translates pages | `start chrome https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb` |
+| Grammarly | corrects English writing | `start chrome https://chromewebstore.google.com/detail/kbfnbcaeplbcioakkpcpgfkobkghlhen` |
+| LanguageTool | corrects many languages | `start chrome https://chromewebstore.google.com/detail/oldceeleldhonbafppcapldpdifcinji` |
+| SponsorBlock | skips sponsors in YouTube videos | `start chrome https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone` |
+| Return YouTube Dislike | shows dislikes on YouTube | `start chrome https://chromewebstore.google.com/detail/gebbhagfogifgggkldgodflihgfeippi` |
+| Unhook | hides YouTube Shorts and suggestions | `start chrome https://chromewebstore.google.com/detail/khncfooichmfjbepaaaebmommgaepoid` |
+| Video Speed Controller | plays videos faster or slower | `start chrome https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk` |
+| Picture-in-Picture | video in a small window, by Google | `start chrome https://chromewebstore.google.com/detail/hkgfoiooedgoejojocmhlaklaeopbecg` |
+| Volume Master | makes sound louder | `start chrome https://chromewebstore.google.com/detail/jghecgabfgfdldnmbfkhmffcabddioke` |
+| GoFullPage | picture of a whole page | `start chrome https://chromewebstore.google.com/detail/fdpohaocaechififmbbbbbknoalclacl` |
+| OneTab | puts all tabs in one list | `start chrome https://chromewebstore.google.com/detail/chphlpgkkbolifaimnlloiipkdnihall` |
+| Momentum | beautiful new tab | `start chrome https://chromewebstore.google.com/detail/laookkfknpbbblfpciffpaejjkokdgca` |
+| Google Keep | notes | `start chrome https://chromewebstore.google.com/detail/lpcaedmchfhocbbapmcbpinfpgnhiddi` |
+| Save to Google Drive | saves pages and pictures | `start chrome https://chromewebstore.google.com/detail/gmbmikajjgmnabiglmofipeabaddhgne` |
+| Google Docs Offline | Google Docs without internet | `start chrome https://chromewebstore.google.com/detail/ghbmnnjooekpmoecnnnilnnbdlolhkhi` |
+| ColorZilla | picks colours from a page | `start chrome https://chromewebstore.google.com/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp` |
+| Tampermonkey | runs small scripts, for experts | `start chrome https://chromewebstore.google.com/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo` |
+
+**The best 5 at once** (opens 5 tabs):
+
+```
+start chrome https://chromewebstore.google.com/detail/ddkjiahejlhfcafbddmgiahcphecmpfh https://chromewebstore.google.com/detail/nngceckbapebfimnlniiiahkandclblb https://chromewebstore.google.com/detail/eimadpbcbfnmbkopoojfekhnkhdbieeh https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone
+```
+
 ## Kurdish Sorani fonts for Office
 
 23 free fonts with every Sorani letter (ڕ ڵ ۆ ێ ە and the rest).
