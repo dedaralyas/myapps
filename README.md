@@ -74,4 +74,11 @@ It is a small homemade script. It sends nothing online, and you can read all of 
 curl -Lo apps.json https://github.com/dedaralyas/myapps/raw/main/apps.json && winget import apps.json
 ```
 
+**Office** (Microsoft 365 for home: Word, Excel, PowerPoint and more, from Microsoft). It is not in the list above, so it has its own line:
+
+```
+curl -Lo %PUBLIC%\office.xml https://github.com/dedaralyas/myapps/raw/main/office.xml && winget install Microsoft.Office --override "/configure %PUBLIC%\office.xml"
+```
+
+You need your own Microsoft 365 subscription: open Word afterwards and sign in.
 Every app comes from its official source, not from this page.
